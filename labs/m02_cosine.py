@@ -38,7 +38,7 @@ def cosine(a, b):
     if length_b == 0 or length_a == 0:
         return 0.0
     else:
-        return dot / length_a * length_b
+        return dot / (length_a * length_b)
 
 
 # ---------------- tests ----------------
