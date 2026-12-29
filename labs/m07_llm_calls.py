@@ -27,7 +27,7 @@ def llm_calls(technique, n):
     }
 
     t = calls.get(technique)
-    if t is None:
+    if not t:
         raise ValueError("unknown technique")
     return t
 
